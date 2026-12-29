@@ -2,12 +2,22 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=d8b4fe&height=160&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=32&duration=3500&pause=1200&color=6A1B9A&center=true&vCenter=true&width=600&height=60&lines=Hiii%2C+I%27m+B%C3%A1rbara!;AI+%E2%80%A2+LLMs+%E2%80%A2+Data+Engineering" alt="Hiii, I'm Bárbara!"/>
+<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=32&duration=3500&pause=1200&color=6A1B9A&center=true&vCenter=true&width=600&height=60&lines=Hiii%2C+I%27m+B%C3%A1rbara!;Data+Engineering+%E2%80%A2+Generative+AI" alt="Hiii, I'm Bárbara!"/>
 
-🎓 **Computer Science** undergraduate student<br>
-✨ Currently learning and building projects in **AI, LLMs, and Data Engineering**<br>
-💼 Open to **internship and junior opportunities** in tech<br>
-📫 How to reach me: **barbararodriguescareer@gmail.com**
+🎓 Completed a **Computer Science** degree at UFOP, Brazil (Dec 2026), with formal conferral coming soon<br>
+📄 First author of a paper published at **IEEE DCOSS-IoT 2024**<br>
+✨ Building projects in **Data Engineering and Generative AI**, and studying **Cloud and DevOps**<br>
+💼 Open to **junior and trainee roles in Data Engineering**, in Brazil or abroad<br>
+📫 How to reach me: **barbararodriguescareer@gmail.com**<br>
+🌐 Website: **[babsnabarbara.github.io](https://babsnabarbara.github.io/?lang=en)**
+
+<br>
+
+### Featured projects
+
+🌦️ **[Weather data ETL pipeline](https://github.com/babsnabarbara/Pipeline-ETL-Dados_Metereologicos)**: Airflow, Docker and PostgreSQL<br>
+🤖 **[RAG chatbot for restaurant menus](https://github.com/babsnabarbara/chatbox-rag-cardapio)**: Python, LangChain and Gemini<br>
+🚗 **[Where to place EV charging stations](https://github.com/babsnabarbara/Aleatorio_ao_Evolutivo-Estrategias-Recarga-Veiculos-Eletricos)**: my thesis, with 4,800 traffic simulations
 
 <br>
 
@@ -18,6 +28,7 @@
 <img align="center" alt="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
 <img align="center" alt="Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
 <img align="center" alt="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+<img align="center" alt="Apache Airflow" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg">
 
 <br><br>
 
